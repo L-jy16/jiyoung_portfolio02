@@ -1,22 +1,76 @@
-## client
-npx create-react-app .
-npm install sass   
-npm install react-bootstrap bootstrap   
-npm install react-router-dom   
-npm install axios   
-npm install http-proxy-middleware   
-npm install @emotion/css    
-npm install @emotion/react  
-npm install @emotion/styled   
-npm install react-avatar npm install moment
+<!-- @format -->
 
+# 이지영의 이전 포트폴리오
 
-## server
-npm init -y;
-npm install express --save;
-npm install nodemon --save;
-npm install path --save;
-npm install mongoose --save;
-npm install multer --save;
-npm install aws-sdk@2.348.0 --save;
-npm install multer-s3@2.10.0 --save;
+사진 썸네일과 `ENTER` 버튼으로 시작하는 이지영의 개인 개발 포트폴리오입니다. 개발자 소개와 기술 스택, 웹 프로젝트, 인터랙션 실습을 이미지 갤러리 형태로 모았습니다. 이 저장소는 [우주 탐사 지도 포트폴리오](https://github.com/L-jy16/portfolio) 이전 버전을 보관합니다.
+
+## 포트폴리오 소개
+
+첫 화면에는 프로젝트와 메뉴를 상징하는 사진 썸네일을 배치했습니다. `ENTER`를 누르면 각 썸네일에서 소개나 프로젝트 상세 페이지로 이동할 수 있는 갤러리가 열립니다. 갤러리에서는 이미지 그룹이 마우스 움직임에 따라 서로 다른 속도로 움직입니다.
+
+상세 페이지에는 작업 화면과 프로젝트 소개를 함께 배치했습니다. 프로젝트에서 다룬 기능을 읽고, 제공되는 링크를 통해 원본 사이트나 GitHub 저장소를 열 수 있습니다. 일부 상세 페이지에는 방문자가 의견을 남길 수 있는 댓글 영역도 있습니다.
+
+## 주요 화면과 기능
+
+| 화면                       | 역할                                                                                                                |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| 첫 화면 `/`                | 포트폴리오 제목과 썸네일을 보여줍니다. GSAP으로 썸네일이 순차적으로 등장하며, `ENTER`를 누르면 갤러리로 이동합니다. |
+| 프로젝트 갤러리 `/home`    | 썸네일을 선택해 프로젝트나 소개 페이지를 엽니다. 마우스 이동에 따라 이미지 그룹이 서로 다른 거리로 움직입니다.      |
+| About Me · Skill · Content | 자기소개, 기술 스택, 연락처와 GitHub 링크를 확인할 수 있습니다.                                                     |
+| 프로젝트 상세              | 작업 이미지와 설명을 보여줍니다. 페이지에 따라 원본 사이트, 코드 저장소, 댓글을 함께 제공합니다.                    |
+| 댓글                       | Axios로 Express의 댓글 API에 요청을 보내고, MongoDB에 댓글을 저장합니다.                                            |
+
+## 수록 프로젝트
+
+### 유튜브 프로젝트
+
+React와 YouTube API를 활용한 동영상 탐색 사이트입니다. 포트폴리오 상세 화면에서 프로젝트를 소개하며, 원본 사이트와 소스 코드 링크를 제공합니다. [소스 코드](https://github.com/L-jy16/youtube-project)
+
+### 영화 프로젝트
+
+Vue.js와 TMDB API를 활용한 영화 탐색 사이트입니다. 영화 정보를 화면으로 구성한 작업을 소개하며, 상세 페이지에서 원본 사이트와 소스 코드를 열 수 있습니다. [소스 코드](https://github.com/L-jy16/movie_vue)
+
+### 뮤덕
+
+뮤지컬과 배우 소식, 서울 대극장 정보를 제공하는 공연 포털입니다. 별도 PHP 프로젝트에서 게시판과 회원가입·로그인을 구현하고, MySQL로 게시글과 회원 정보를 관리했습니다. [소스 코드](https://github.com/L-jy16/myuduck)
+
+### ADD Plus
+
+대학과 학과 정보를 찾아보고 커뮤니티를 이용할 수 있는 대학 정보 포털입니다. 상세 페이지에서 Node.js, MongoDB, Firebase, 커리어넷을 활용한 작업을 소개합니다. [소스 코드](https://github.com/L-jy16/ADD-plus)
+
+### 블로그와 이전 포트폴리오 작업
+
+PHP 블로그와 Vite 기반 포트폴리오 작업도 갤러리에 포함돼 있습니다. 각 상세 페이지에서 작업 설명과 관련 링크를 확인할 수 있습니다. [PHP 블로그 코드](https://github.com/L-jy16/webs2024/tree/main/php2) · [Vite 포트폴리오 코드](https://github.com/L-jy16/vite-project)
+
+### JavaScript 인터랙션 실습
+
+검색 화면, GSAP 애니메이션, 마우스 효과, 슬라이드 작업을 개별 페이지로 정리했습니다. 각 페이지에서 실습 화면과 구현 코드를 확인할 수 있습니다. [실습 저장소](https://github.com/L-jy16/webs2024/tree/main/javascript)
+
+## 사용 스택
+
+| 영역        | 기술                        | 적용 내용                                                          |
+| ----------- | --------------------------- | ------------------------------------------------------------------ |
+| 화면        | React, React Router, SCSS   | 갤러리와 상세 페이지 구성, 페이지 이동과 스타일                    |
+| 인터랙션    | GSAP, requestAnimationFrame | 썸네일 등장, 상세 화면 전환, 마우스 움직임에 따른 이미지 위치 갱신 |
+| 통신        | Axios                       | 댓글 API 호출                                                      |
+| 서버        | Node.js, Express            | React 빌드 제공, 페이지 경로 처리와 댓글 API                       |
+| 데이터 저장 | MongoDB, Mongoose           | 댓글 데이터 저장과 조회                                            |
+
+위 표는 포트폴리오 사이트 자체의 기술입니다. Vue.js, PHP, MySQL 등은 수록된 개별 프로젝트에서 사용했습니다.
+
+## 디렉터리 구조
+
+```text
+App/
+├── client/
+│   ├── public/                    HTML과 정적 파일
+│   └── src/
+│       ├── pages/                 첫 화면과 프로젝트 갤러리
+│       ├── components/work/       소개 및 프로젝트 상세 화면
+│       ├── components/reple/      댓글 작성 및 목록 UI
+│       └── assets/                이미지, 폰트 및 SCSS
+├── server/
+│   ├── model/                     Mongoose 모델
+│   └── router/                    댓글 API 라우터
+└── index.js                       Express 서버 진입점
+```
